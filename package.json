@@ -1,5 +1,9 @@
 {
-  
+  "name": "todo-server",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
